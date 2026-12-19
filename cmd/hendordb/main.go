@@ -1,9 +1,9 @@
 package main
-import (
-	"fmt"
-	"math/rand"
-)
+import "fmt"
+
 
 func main(){
-	fmt.Println("My favorite number is", rand.Intn(10))
+
+	fmt.Println("Welcome to HenDorDB\nVersion 0.1.0")
+	
 }
