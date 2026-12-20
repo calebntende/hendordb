@@ -1,9 +1,12 @@
 package main
+
 import "fmt"
 
+const version = "0.1.0"
 
-func main(){
+func main() {
 
-	fmt.Println("Welcome to HenDorDB\nVersion 0.1.0")
-	
+	name := "Welcome to HenDorDB\n"
+	fmt.Println(name, version)
+
 }
