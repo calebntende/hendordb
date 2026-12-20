@@ -6,7 +6,7 @@ const version = "0.1.0"
 
 func main() {
 
-	name := "Welcome to HenDorDB\n"
-	fmt.Println(name, version)
+	name := "HenDorDB"
+	fmt.Printf("Welcome to %s \nVersion %s\n", name, version)
 
 }
